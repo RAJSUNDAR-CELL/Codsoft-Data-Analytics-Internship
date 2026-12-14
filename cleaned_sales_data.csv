@@ -1,0 +1,19 @@
+order_id,customer_name,age,city,product,price,order_date
+101,Alice Johnson,28.0,New York,Laptop,1200.0,2026-01-10
+102,Bob Smith,31.0,Los Angeles,Mouse,25.0,2026-01-11
+103,Charlie Brown,35.0,Chicago,Keyboard,75.0,2026-01-12
+104,Diana Prince,30.0,Unknown,Monitor,300.0,2026-01-13
+105,Evan Wright,42.0,Houston,Headphones,150.0,
+106,Fiona Green,25.0,Miami,Laptop,1150.0,2026-01-15
+107,George King,31.0,Seattle,Mouse,25.0,2026-01-16
+108,Hannah Lee,31.0,Boston,Webcam,80.0,2026-01-17
+109,Ian Curtis,29.0,New York,Unknown,45.0,2026-01-18
+110,Julia Roberts,38.0,Chicago,Keyboard,75.0,2026-01-19
+111,Kevin Hart,45.0,Atlanta,Monitor,320.0,2026-01-20
+112,Laura Palmer,22.0,Seattle,Headphones,85.0,2026-01-21
+113,Mike Ross,33.0,New York,Laptop,1100.0,2026-01-22
+114,Nina Simone,31.0,Miami,Mouse,30.0,2026-01-23
+115,Oscar Wilde,50.0,Boston,Webcam,85.0,2026-01-24
+116,Paula Abdul,41.0,Houston,Keyboard,70.0,2026-01-25
+117,Quinn Fabray,24.0,Unknown,Monitor,290.0,2026-01-26
+118,Rachel Zane,29.0,Chicago,Laptop,1250.0,2026-01-27

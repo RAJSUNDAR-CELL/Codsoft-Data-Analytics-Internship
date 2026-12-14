@@ -1,0 +1,21 @@
+Order_ID,Customer_Name,Age,City,Product,Price,Order_Date
+101,  alice johnson ,28,New York,Laptop,$1200,2026-01-10
+102,Bob Smith,,Los Angeles,Mouse,$25,2026/01/11
+103,charlie brown,35,chicago ,Keyboard,$75,2026-01-12
+101,  alice johnson ,28,New York,Laptop,$1200,2026-01-10
+104,Diana Prince,30,,Monitor,$300,2026-01-13
+105,Evan Wright,42,Houston,Headphones,$150,invalid_date
+106,Fiona Green,25,  miami,Laptop,"$1,150",2026-01-15
+107,George King,,Seattle,Mouse,$25,2026-01-16
+108,Hannah Lee,31,Boston,Webcam,$80,2026-01-17
+109,Ian Curtis,29,New York,,$45,2026-01-18
+110,  julia roberts,38,Chicago,Keyboard,$75,2026-01-19
+103,charlie brown,35,chicago ,Keyboard,$75,2026-01-12
+111,Kevin Hart,45,Atlanta,Monitor,$320,2026-01-20
+112,Laura Palmer,22,Seattle,Headphones,,2026-01-21
+113,Mike Ross,33,NEW YORK,Laptop,$1100,2026-01-22
+114,Nina Simone,,Miami,Mouse,$30,2026-01-23
+115,Oscar Wilde,50,boston ,Webcam,$85,2026-01-24
+116,Paula Abdul,41,Houston,Keyboard,$70,2026-01-25
+117,Quinn Fabray,24,,Monitor,$290,2026-01-26
+118,Rachel Zane,29,Chicago,Laptop,$1250,2026-01-27
